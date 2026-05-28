@@ -1,0 +1,14 @@
+
+
+# data files
+datasets/
+*/**/datasets/
+*/**/data/
+
+# cache files
+__pycache__
+
+# output files
+*/**/outputs/
+*/**/weights/
+*/**/logs/
